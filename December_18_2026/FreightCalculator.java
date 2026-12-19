@@ -1,3 +1,4 @@
+package December_18_2026;
 import java.util.Scanner;
 public class FreightCalculator{
     public static void main(String[] args) {
