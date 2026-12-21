@@ -31,6 +31,5 @@ public class StartThermostat_9 {
         }else{
             System.out.println("Invalid Season!");
         }
-        sc.close();
     }
 }
