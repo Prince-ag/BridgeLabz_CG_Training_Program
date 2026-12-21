@@ -15,8 +15,6 @@ public class WaterSupply_12 {
         else if(Usage>50){
             charge = 20*15 + 30*28 + (Usage-50)*42;
         }
-        
-
         float levi=0.0f;
         if(Usage>60){
             levi = charge*0.12f;
