@@ -38,7 +38,5 @@ public class ParcelDelivery_15 {
         else{
             System.out.println("Tier : 'Tier-3 Standard' ");
         }
-        
     }
-    
 }
