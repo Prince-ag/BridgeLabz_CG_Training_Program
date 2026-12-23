@@ -14,8 +14,9 @@ public class Terrain_Map_3 {
                 arr[i][j]= sc.nextInt();
             }
         }
+        // For the Sorted Matrix
         System.out.println("Saddle Point is : "+ arr[2][0] + " at position : (2,0)");
-
+        
 
     }
 }
